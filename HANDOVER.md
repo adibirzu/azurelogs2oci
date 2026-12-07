@@ -13,7 +13,7 @@ Start from a fresh checkout of `main`. Follow the repository's validation instru
 | File | Purpose |
 | --- | --- |
 | [README.md](README.md) | Project overview |
-| [docs/EVENT_FORMAT_DOCUMENTATION.md](docs/EVENT_FORMAT_DOCUMENTATION.md) | Supported event envelope |
+| [Event Hubs forwarder](function/EventHubsNamespaceToOCIStreaming/eventhub_to_oci/__init__.py) | Outbound format. Unwraps the Azure Event Hubs `records` array and adds `cloudProvider` to each dictionary record before forwarding it. |
 | [docs/DEMO_ECOSYSTEM.md](docs/DEMO_ECOSYSTEM.md) | Integration responsibilities |
 | [session-handoff.md](session-handoff.md) | Prior development context |
 
